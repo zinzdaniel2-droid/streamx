@@ -1,3 +1,4 @@
+<img width="1918" height="1030" alt="Screenshot 2026-12-09 153312" src="https://github.com/user-attachments/assets/1d8c0ebd-962a-4390-ac07-0a09b5d7d506" />
 Kostenloser Player
 
 Spenden: Paypal lichtblickanimalhelp@gmail.com
